@@ -45,3 +45,16 @@ Domain-specific schemas (Yelp vs. email) keep the same *types* and conventions (
 - Privacy defenses behave differently:
   - Hard redaction can **wreck utility**
   - Noise-based synthetic generation provides a **smoother fidelity knob**, but email domains can behave weird due to templated text
+
+## Data availability
+
+The raw source corpora are **not stored in this repo**. They are public:
+[Yelp Open Dataset](https://www.yelp.com/dataset),
+[Enron email corpus](https://www.cs.cmu.edu/~enron/), and the Clinton FOIA
+email release (Kaggle). The notebooks in each domain folder regenerate the
+derived artifacts from those sources.
+
+## License
+
+MIT (code) — see [LICENSE](LICENSE). The underlying datasets keep their own
+licenses/terms.
